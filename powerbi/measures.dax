@@ -1,0 +1,80 @@
+// ============================================================================
+// Power BI DAX Measures - Personal Expense Tracker (Banking & Finance)
+// Import into Power BI Desktop Model after loading Star Schema tables
+// ============================================================================
+
+Gross Spend =
+SUM( FACT_EXPENSES[GROSS_AMOUNT] )
+
+Refund Credits =
+SUM( FACT_EXPENSES[REFUND_AMOUNT] )
+
+Net Monthly Spend =
+SUM( FACT_EXPENSES[NET_AMOUNT] )
+
+Total Monthly Budget =
+SUM( DIM_BUDGET[BUDGET_LIMIT] )
+
+Budget Variance =
+[Total Monthly Budget] - [Net Monthly Spend]
+
+Budget Utilization % =
+DIVIDE( [Net Monthly Spend], [Total Monthly Budget], 0 )
+
+Budget Status =
+VAR Util = [Budget Utilization %]
+RETURN
+SWITCH(
+    TRUE(),
+    ISBLANK( [Total Monthly Budget] ), "NO BUDGET",
+    Util > 1, "BREACH",
+    Util >= 0.80, "WARNING",
+    "OK"
+)
+
+Budget Breach Count =
+COUNTROWS(
+    FILTER(
+        SUMMARIZE(
+            DIM_BUDGET,
+            DIM_BUDGET[YEAR_MONTH],
+            DIM_CATEGORY[CATEGORY_NAME]
+        ),
+        [Budget Utilization %] > 1
+    )
+)
+
+Uncategorised Txn Count =
+CALCULATE(
+    COUNTROWS( FACT_EXPENSES ),
+    FACT_EXPENSES[IS_UNCATEGORISED] = "Y"
+)
+
+Uncategorised Rate % =
+DIVIDE( [Uncategorised Txn Count], COUNTROWS( FACT_EXPENSES ), 0 )
+
+Month-End Boundary Txns =
+CALCULATE(
+    COUNTROWS( FACT_EXPENSES ),
+    FACT_EXPENSES[IS_MONTH_END_BOUNDARY] = "Y"
+)
+
+Prev Month Net Spend =
+CALCULATE(
+    [Net Monthly Spend],
+    DATEADD( DIM_DATE[FULL_DATE], -1, MONTH )
+)
+
+MoM Spend Growth % =
+DIVIDE(
+    [Net Monthly Spend] - [Prev Month Net Spend],
+    [Prev Month Net Spend],
+    BLANK()
+)
+
+Category Spend Share % =
+DIVIDE(
+    [Net Monthly Spend],
+    CALCULATE( [Net Monthly Spend], ALL( DIM_CATEGORY ) ),
+    0
+)

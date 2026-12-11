@@ -1,0 +1,61 @@
+YEAR_MONTH,CATEGORY_ID,CATEGORY_NAME,CATEGORY_GROUP,BUDGET_LIMIT,GROSS_SPEND,REFUND_CREDITS,NET_SPEND,BUDGET_VARIANCE,UTILIZATION_PCT,BUDGET_STATUS
+2026-01,1,Housing & Rent,Essential,1650.0,1550.0,0.0,1550.0,100.0,93.94,WARNING
+2026-01,2,Groceries & Dining,Essential,650.0,703.57,22.5,681.07,-31.07,104.78,BREACH
+2026-01,3,Utilities & Telecom,Essential,260.0,259.02,0.0,259.02,0.98,99.62,WARNING
+2026-01,4,Transport & Fuel,Essential,240.0,320.02,0.0,320.02,-80.02,133.34,BREACH
+2026-01,5,Healthcare & Insurance,Essential,280.0,211.89,0.0,211.89,68.11,75.67,OK
+2026-01,6,Banking Fees & Interest,Financial,60.0,45.48,0.0,45.48,14.52,75.8,OK
+2026-01,7,Subscriptions & Digital,Discretionary,110.0,41.97,0.0,41.97,68.03,38.15,OK
+2026-01,8,Shopping & Retail,Discretionary,320.0,345.7,45.0,300.7,19.3,93.97,WARNING
+2026-01,9,Travel & Leisure,Discretionary,300.0,40.21,0.0,40.21,259.79,13.4,OK
+2026-01,10,Uncategorised,Review,100.0,88.25,0.0,88.25,11.75,88.25,WARNING
+2026-02,1,Housing & Rent,Essential,1650.0,1550.0,0.0,1550.0,100.0,93.94,WARNING
+2026-02,2,Groceries & Dining,Essential,650.0,701.63,22.5,679.13,-29.13,104.48,BREACH
+2026-02,3,Utilities & Telecom,Essential,260.0,237.19,0.0,237.19,22.81,91.23,WARNING
+2026-02,4,Transport & Fuel,Essential,240.0,249.07,0.0,249.07,-9.07,103.78,BREACH
+2026-02,5,Healthcare & Insurance,Essential,280.0,303.23,0.0,303.23,-23.23,108.3,BREACH
+2026-02,6,Banking Fees & Interest,Financial,60.0,48.19,0.0,48.19,11.81,80.32,WARNING
+2026-02,7,Subscriptions & Digital,Discretionary,110.0,41.97,0.0,41.97,68.03,38.15,OK
+2026-02,8,Shopping & Retail,Discretionary,320.0,337.86,45.0,292.86,27.14,91.52,WARNING
+2026-02,9,Travel & Leisure,Discretionary,300.0,37.02,0.0,37.02,262.98,12.34,OK
+2026-02,10,Uncategorised,Review,100.0,88.25,0.0,88.25,11.75,88.25,WARNING
+2026-03,1,Housing & Rent,Essential,1650.0,1550.0,0.0,1550.0,100.0,93.94,WARNING
+2026-03,2,Groceries & Dining,Essential,650.0,1274.22,22.5,1251.72,-601.72,192.57,BREACH
+2026-03,3,Utilities & Telecom,Essential,260.0,246.94,0.0,246.94,13.06,94.98,WARNING
+2026-03,4,Transport & Fuel,Essential,240.0,267.88,0.0,267.88,-27.88,111.62,BREACH
+2026-03,5,Healthcare & Insurance,Essential,280.0,247.94,0.0,247.94,32.06,88.55,WARNING
+2026-03,6,Banking Fees & Interest,Financial,60.0,57.56,0.0,57.56,2.44,95.93,WARNING
+2026-03,7,Subscriptions & Digital,Discretionary,110.0,41.97,0.0,41.97,68.03,38.15,OK
+2026-03,8,Shopping & Retail,Discretionary,320.0,718.05,45.0,673.05,-353.05,210.33,BREACH
+2026-03,9,Travel & Leisure,Discretionary,300.0,0.0,0.0,0.0,300.0,0.0,OK
+2026-03,10,Uncategorised,Review,100.0,130.25,0.0,130.25,-30.25,130.25,BREACH
+2026-04,1,Housing & Rent,Essential,1650.0,1550.0,0.0,1550.0,100.0,93.94,WARNING
+2026-04,2,Groceries & Dining,Essential,650.0,441.35,22.5,418.85,231.15,64.44,OK
+2026-04,3,Utilities & Telecom,Essential,260.0,269.13,0.0,269.13,-9.13,103.51,BREACH
+2026-04,4,Transport & Fuel,Essential,240.0,284.35,0.0,284.35,-44.35,118.48,BREACH
+2026-04,5,Healthcare & Insurance,Essential,280.0,298.16,0.0,298.16,-18.16,106.49,BREACH
+2026-04,6,Banking Fees & Interest,Financial,60.0,55.95,0.0,55.95,4.05,93.25,WARNING
+2026-04,7,Subscriptions & Digital,Discretionary,110.0,41.97,0.0,41.97,68.03,38.15,OK
+2026-04,8,Shopping & Retail,Discretionary,320.0,247.78,45.0,202.78,117.22,63.37,OK
+2026-04,9,Travel & Leisure,Discretionary,300.0,47.22,0.0,47.22,252.78,15.74,OK
+2026-04,10,Uncategorised,Review,100.0,88.25,0.0,88.25,11.75,88.25,WARNING
+2026-05,1,Housing & Rent,Essential,1650.0,1550.0,0.0,1550.0,100.0,93.94,WARNING
+2026-05,2,Groceries & Dining,Essential,650.0,665.03,22.5,642.53,7.47,98.85,WARNING
+2026-05,3,Utilities & Telecom,Essential,260.0,240.43,0.0,240.43,19.57,92.47,WARNING
+2026-05,4,Transport & Fuel,Essential,240.0,242.27,0.0,242.27,-2.27,100.95,BREACH
+2026-05,5,Healthcare & Insurance,Essential,280.0,243.74,0.0,243.74,36.26,87.05,WARNING
+2026-05,6,Banking Fees & Interest,Financial,60.0,88.97,0.0,88.97,-28.97,148.28,BREACH
+2026-05,7,Subscriptions & Digital,Discretionary,110.0,41.97,0.0,41.97,68.03,38.15,OK
+2026-05,8,Shopping & Retail,Discretionary,320.0,405.25,45.0,360.25,-40.25,112.58,BREACH
+2026-05,9,Travel & Leisure,Discretionary,300.0,605.0,125.0,480.0,-180.0,160.0,BREACH
+2026-05,10,Uncategorised,Review,100.0,88.25,0.0,88.25,11.75,88.25,WARNING
+2026-06,1,Housing & Rent,Essential,1650.0,1550.0,0.0,1550.0,100.0,93.94,WARNING
+2026-06,2,Groceries & Dining,Essential,650.0,781.96,22.5,759.46,-109.46,116.84,BREACH
+2026-06,3,Utilities & Telecom,Essential,260.0,240.12,0.0,240.12,19.88,92.35,WARNING
+2026-06,4,Transport & Fuel,Essential,240.0,256.0,0.0,256.0,-16.0,106.67,BREACH
+2026-06,5,Healthcare & Insurance,Essential,280.0,223.25,0.0,223.25,56.75,79.73,OK
+2026-06,6,Banking Fees & Interest,Financial,60.0,36.12,0.0,36.12,23.88,60.2,OK
+2026-06,7,Subscriptions & Digital,Discretionary,110.0,119.97,0.0,119.97,-9.97,109.06,BREACH
+2026-06,8,Shopping & Retail,Discretionary,320.0,718.36,45.0,673.36,-353.36,210.42,BREACH
+2026-06,9,Travel & Leisure,Discretionary,300.0,0.0,0.0,0.0,300.0,0.0,OK
+2026-06,10,Uncategorised,Review,100.0,130.25,0.0,130.25,-30.25,130.25,BREACH

@@ -1,0 +1,240 @@
+TXN_ID,TXN_DATE,POST_DATE,ACCOUNT_CODE,ACCOUNT_NAME,ACCOUNT_TYPE,INSTITUTION,MERCHANT_DESC,TXN_TYPE,AMOUNT,CURRENCY,NOTES
+TXN-202601-1001,2026-01-01,2026-01-02,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,OAKWOOD APARTMENTS RENT ACH,DEBIT,"$1,550.00",USD,Recurring bill
+TXN-202601-1002,2026-01-05 10:47:00,2026-01-05,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,BLUECROSS HEALTH PREMIUM,DEBIT,185.00,USD,Recurring bill
+TXN-202601-1003,2026-01-08,2026-01-08,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,METRO FIBER INTERNET,DEBIT,$59.99,USD,Recurring bill
+TXN-202601-1004,2026-01-12,2026-01-12,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,  CONEDISON ELECTRIC UTILITY  ,DEBIT,126.53,USD,Recurring bill
+TXN-202601-1005,2026-01-14 11:28:00,2026-01-15,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,VERIZON WIRELESS AUTOPAY,DEBIT,$72.50,USD,Recurring bill
+TXN-202601-1006,2026-01-16,2026-01-17,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,SPOTIFY USA PREMIUM,DEBIT,$11.99,USD,Recurring bill
+TXN-202601-1007,2026-01-18 13:06:00,2026-01-18,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,NETFLIX.COM STREAMING,DEBIT,19.99,USD,Recurring bill
+TXN-202601-1008,20/01/2026,2026-01-21,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,  APPLE CLOUD STORAGE  ,DEBIT,9.99,USD,Recurring bill
+TXN-202601-1009,2026-01-05,2026-01-06,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,FRESH MARKET SUPERSTORE,DEBIT,90.38,USD,Standard card/account spend
+TXN-202601-1010,2026-01-26 16:05:54,2026-01-26,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,whole foods market #104,DEBIT,USD 110.11,USD,Standard card/account spend
+TXN-202601-1011,2026-01-13 12:23:22,2026-01-13,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,CHIPOTLE MEXICAN GRILL,DEBIT,$26.53,USD,Standard card/account spend
+TXN-202601-1012,07/01/2026,2026-01-09,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,PANERA BREAD CAFE #33,DEBIT,24.76,USD,Standard card/account spend
+TXN-202601-1013,27/01/2026,2026-01-27,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,TRADER JOE'S #219,DEBIT,$103.21,USD,Standard card/account spend
+TXN-202601-1014,22/01/2026,2026-01-22,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,FRESH MARKET SUPERSTORE,DEBIT,93.44,USD,Standard card/account spend
+TXN-202601-1015,2026-01-09 11:32:31,2026-01-09,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,panera bread cafe #33,DEBIT,$18.99,USD,Standard card/account spend
+TXN-202601-1016,2026-01-23 20:38:04,2026-01-24,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,FRESH MARKET SUPERSTORE,DEBIT,USD 67.32,USD,Standard card/account spend
+TXN-202601-1017,02/01/2026,2026-01-04,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,PANERA BREAD CAFE #33,DEBIT,27.06,USD,Standard card/account spend
+TXN-202601-1018,2026-01-16,2026-01-18,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,STARBUCKS COFFEE #8841,DEBIT,10.27,USD,Standard card/account spend
+TXN-202601-1019,22/01/2026,2026-01-22,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,FRESH MARKET SUPERSTORE,DEBIT,77.98,USD,Standard card/account spend
+TXN-202601-1020,2026-01-13 16:15:03,2026-01-13,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,whole foods market #104,DEBIT,53.52,USD,Standard card/account spend
+TXN-202601-1021,19/01/2026,2026-01-20,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,SHELL OIL STATION #4092,DEBIT,67.30,USD,Standard card/account spend
+TXN-202601-1022,2026-01-26 13:45:19,2026-01-27,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,CHEVRON GAS & MART,DEBIT,61.87,USD,Standard card/account spend
+TXN-202601-1023,2026-01-04,2026-01-06,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,SHELL OIL STATION #4092,DEBIT,43.93,USD,Standard card/account spend
+TXN-202601-1024,2026-01-03 14:04:57,2026-01-03,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,SHELL OIL STATION #4092,DEBIT,$58.65,USD,Standard card/account spend
+TXN-202601-1025,2026-01-08,2026-01-10,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,uber trip help.uber.com,DEBIT,34.07,USD,Standard card/account spend
+TXN-202601-1026,2026-01-05 20:22:27,2026-01-06,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,TARGET SUPERSTORE #0912,DEBIT,47.04,USD,Standard card/account spend
+TXN-202601-1027,2026-01-12,2026-01-12,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,AMAZON MARKETPLACE PMTS,DEBIT,80.77,USD,Standard card/account spend
+TXN-202601-1028,2026-01-09 09:28:51,2026-01-11,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,AMAZON MARKETPLACE PMTS,DEBIT,63.27,USD,Standard card/account spend
+TXN-202601-1029,2026-01-29,2026-01-30,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,AMAZON MARKETPLACE PMTS,DEBIT,154.62,USD,Standard card/account spend
+TXN-202601-1030,2026-01-02 19:16:59,2026-01-03,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,cvs pharmacy #7721,DEBIT,26.89,USD,Standard card/account spend
+TXN-202601-1031,08/01/2026,2026-01-10,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,OVERDRAFT / WIRE TRANSFER FEE,DEBIT,18.80,USD,Standard card/account spend
+TXN-202601-1032,2026-01-18 12:03:32,2026-01-18,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,OVERDRAFT / WIRE TRANSFER FEE,DEBIT,26.68,USD,Standard card/account spend
+TXN-202601-1033,2026-01-20 15:20:00,2026-01-21,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,AMC THEATRES TICKETS,DEBIT,$40.21,USD,High-value spend event
+TXN-202601-1034,2026-01-10 19:15:00,2026-01-11,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,POS TXN #99482 UNKNOWN VENDOR,DEBIT,48.75,USD,Unrecognized merchant descriptor
+TXN-202601-1035,2026-01-23 19:15:00,2026-01-24,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,MISC ACH DEBIT 7721,DEBIT,39.50,USD,Unrecognized merchant descriptor
+TXN-202601-1036,2026-01-18 11:40:00,2026-01-19,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,REFUND - AMAZON MARKETPLACE PMTS,REFUND,-45.00,USD,Merchant refund / reversal credit
+TXN-202601-1037,2026-01-25 11:40:00,2026-01-26,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,REVERSAL CREDIT - WHOLE FOODS MARKET,REFUND,-22.50,USD,Merchant refund / reversal credit
+TXN-202601-1038,2026-01-31 23:55:00,2026-02-01,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,SHELL OIL STATION #4092,DEBIT,54.20,USD,Month-end boundary timestamp; posts next calendar month
+TXN-202602-1039,2026-02-01 09:56:00,2026-02-01,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,OAKWOOD APARTMENTS RENT ACH,DEBIT,1550.00,USD,Recurring bill
+TXN-202602-1040,05/02/2026,2026-02-06,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,  BLUECROSS HEALTH PREMIUM  ,DEBIT,$185.00,USD,Recurring bill
+TXN-202602-1041,2026-02-08,2026-02-09,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,METRO FIBER INTERNET,DEBIT,USD 59.99,USD,Recurring bill
+TXN-202602-1042,2026-02-12 14:08:00,2026-02-13,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,CONEDISON ELECTRIC UTILITY,DEBIT,USD 104.70,USD,Recurring bill
+TXN-202602-1043,2026-02-14 09:00:00,2026-02-15,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,VERIZON WIRELESS AUTOPAY,DEBIT,72.50,USD,Recurring bill
+TXN-202602-1044,2026-02-16,2026-02-17,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,  SPOTIFY USA PREMIUM  ,DEBIT,USD 11.99,USD,Recurring bill
+TXN-202602-1045,18/02/2026,2026-02-18,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,NETFLIX.COM STREAMING,DEBIT,USD 19.99,USD,Recurring bill
+TXN-202602-1046,2026-02-20 10:28:00,2026-02-21,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,APPLE CLOUD STORAGE,DEBIT,USD 9.99,USD,Recurring bill
+TXN-202602-1047,06/02/2026,2026-02-06,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,FRESH MARKET SUPERSTORE,DEBIT,USD 62.98,USD,Standard card/account spend
+TXN-202602-1048,12/02/2026,2026-02-13,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,PANERA BREAD CAFE #33,DEBIT,15.69,USD,Standard card/account spend
+TXN-202602-1049,2026-02-10,2026-02-10,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,WHOLE FOODS MARKET #104,DEBIT,107.33,USD,Standard card/account spend
+TXN-202602-1050,2026-02-19 07:07:04,2026-02-21,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,panera bread cafe #33,DEBIT,USD 24.35,USD,Standard card/account spend
+TXN-202602-1051,15/02/2026,2026-02-16,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,PANERA BREAD CAFE #33,DEBIT,$21.67,USD,Standard card/account spend
+TXN-202602-1052,2026-02-05,2026-02-06,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,FRESH MARKET SUPERSTORE,DEBIT,$74.21,USD,Standard card/account spend
+TXN-202602-1053,2026-02-02,2026-02-03,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,TRADER JOE'S #219,DEBIT,USD 108.16,USD,Standard card/account spend
+TXN-202602-1054,2026-02-05,2026-02-06,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,TRADER JOE'S #219,DEBIT,100.35,USD,Standard card/account spend
+TXN-202602-1055,09/02/2026,2026-02-09,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,starbucks coffee #8841,DEBIT,USD 8.77,USD,Standard card/account spend
+TXN-202602-1056,2026-02-10 18:41:32,2026-02-11,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,WHOLE FOODS MARKET #104,DEBIT,141.59,USD,Standard card/account spend
+TXN-202602-1057,10/02/2026,2026-02-11,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,STARBUCKS COFFEE #8841,DEBIT,7.31,USD,Standard card/account spend
+TXN-202602-1058,2026-02-05 19:57:36,2026-02-05,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,PANERA BREAD CAFE #33,DEBIT,29.22,USD,Standard card/account spend
+TXN-202602-1059,19/02/2026,2026-02-19,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,SHELL OIL STATION #4092,DEBIT,52.64,USD,Standard card/account spend
+TXN-202602-1060,2026-02-23,2026-02-25,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,uber trip help.uber.com,DEBIT,$29.21,USD,Standard card/account spend
+TXN-202602-1061,2026-02-14 12:39:36,2026-02-15,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,METRO TRANSIT PASS,DEBIT,USD 47.63,USD,Standard card/account spend
+TXN-202602-1062,2026-02-20 17:29:28,2026-02-21,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,UBER TRIP HELP.UBER.COM,DEBIT,$20.31,USD,Standard card/account spend
+TXN-202602-1063,2026-02-23,2026-02-23,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,SHELL OIL STATION #4092,DEBIT,$45.08,USD,Standard card/account spend
+TXN-202602-1064,2026-02-09 22:39:54,2026-02-09,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,AMAZON MARKETPLACE PMTS,DEBIT,$27.44,USD,Standard card/account spend
+TXN-202602-1065,2026-02-17 19:15:09,2026-02-19,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,best buy electronics,DEBIT,166.86,USD,Standard card/account spend
+TXN-202602-1066,2026-02-24 21:03:35,2026-02-24,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,AMAZON MARKETPLACE PMTS,DEBIT,$48.80,USD,Standard card/account spend
+TXN-202602-1067,2026-02-19 17:48:57,2026-02-20,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,TARGET SUPERSTORE #0912,DEBIT,$94.76,USD,Standard card/account spend
+TXN-202602-1068,2026-02-16 15:48:15,2026-02-18,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,CITY DENTAL CLINIC,DEBIT,$118.23,USD,Standard card/account spend
+TXN-202602-1069,2026-02-24 16:15:17,2026-02-25,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,CREDIT CARD INTEREST CHARGE,DEBIT,$28.56,USD,Standard card/account spend
+TXN-202602-1070,2026-02-24 11:45:13,2026-02-24,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,overdraft / wire transfer fee,DEBIT,USD 19.63,USD,Standard card/account spend
+TXN-202602-1071,2026-02-20 15:20:00,2026-02-21,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,AMC THEATRES TICKETS,DEBIT,$37.02,USD,High-value spend event
+TXN-202602-1072,2026-02-10 19:15:00,2026-02-11,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,POS TXN #99482 UNKNOWN VENDOR,DEBIT,48.75,USD,Unrecognized merchant descriptor
+TXN-202602-1073,2026-02-23 19:15:00,2026-02-24,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,MISC ACH DEBIT 7721,DEBIT,39.50,USD,Unrecognized merchant descriptor
+TXN-202602-1074,2026-02-18 11:40:00,2026-02-19,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,REFUND - AMAZON MARKETPLACE PMTS,REFUND,-45.00,USD,Merchant refund / reversal credit
+TXN-202602-1075,2026-02-25 11:40:00,2026-02-26,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,REVERSAL CREDIT - WHOLE FOODS MARKET,REFUND,-22.50,USD,Merchant refund / reversal credit
+TXN-202602-1076,2026-02-28 23:55:00,2026-03-01,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,SHELL OIL STATION #4092,DEBIT,54.20,USD,Month-end boundary timestamp; posts next calendar month
+TXN-202603-1077,2026-03-01 11:53:00,2026-03-02,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,OAKWOOD APARTMENTS RENT ACH,DEBIT,1550.00,USD,Recurring bill
+TXN-202603-1078,2026-03-05 17:24:00,2026-03-06,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,BLUECROSS HEALTH PREMIUM,DEBIT,USD 185.00,USD,Recurring bill
+TXN-202603-1079,2026-03-08 12:48:00,2026-03-09,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,METRO FIBER INTERNET,DEBIT,$59.99,USD,Recurring bill
+TXN-202603-1080,2026-03-12 15:14:00,2026-03-13,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,  CONEDISON ELECTRIC UTILITY  ,DEBIT,114.45,USD,Recurring bill
+TXN-202603-1081,2026-03-14 08:24:00,2026-03-15,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,VERIZON WIRELESS AUTOPAY,DEBIT,$72.50,USD,Recurring bill
+TXN-202603-1082,2026-03-16 15:58:00,2026-03-16,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,SPOTIFY USA PREMIUM,DEBIT,11.99,USD,Recurring bill
+TXN-202603-1083,2026-03-18 17:36:00,2026-03-18,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,NETFLIX.COM STREAMING,DEBIT,19.99,USD,Recurring bill
+TXN-202603-1084,2026-03-20,2026-03-21,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,  APPLE CLOUD STORAGE  ,DEBIT,9.99,USD,Recurring bill
+TXN-202603-1085,2026-03-08 21:20:21,2026-03-09,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,starbucks coffee #8841,DEBIT,USD 9.63,USD,Standard card/account spend
+TXN-202603-1086,2026-03-25 08:22:14,2026-03-27,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,WHOLE FOODS MARKET #104,DEBIT,90.44,USD,Standard card/account spend
+TXN-202603-1087,2026-03-02,2026-03-03,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,TRADER JOE'S #219,DEBIT,51.55,USD,Standard card/account spend
+TXN-202603-1088,2026-03-13,2026-03-15,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,FRESH MARKET SUPERSTORE,DEBIT,USD 74.73,USD,Standard card/account spend
+TXN-202603-1089,2026-03-11,2026-03-11,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,WHOLE FOODS MARKET #104,DEBIT,101.60,USD,Standard card/account spend
+TXN-202603-1090,2026-03-29 10:50:36,2026-03-29,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,fresh market superstore,DEBIT,USD 114.48,USD,Standard card/account spend
+TXN-202603-1091,2026-03-12 07:54:26,2026-03-13,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,WHOLE FOODS MARKET #104,DEBIT,USD 94.11,USD,Standard card/account spend
+TXN-202603-1092,2026-03-16 11:27:11,2026-03-18,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,FRESH MARKET SUPERSTORE,DEBIT,123.65,USD,Standard card/account spend
+TXN-202603-1093,20/03/2026,2026-03-20,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,CHIPOTLE MEXICAN GRILL,DEBIT,30.43,USD,Standard card/account spend
+TXN-202603-1094,2026-03-20,2026-03-21,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,TRADER JOE'S #219,DEBIT,97.29,USD,Standard card/account spend
+TXN-202603-1095,2026-03-10 17:17:56,2026-03-12,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,trader joe's #219,DEBIT,$64.45,USD,Standard card/account spend
+TXN-202603-1096,2026-03-15 22:35:48,2026-03-15,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,WHOLE FOODS MARKET #104,DEBIT,66.86,USD,Standard card/account spend
+TXN-202603-1097,2026-03-09 19:44:15,2026-03-10,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,SHELL OIL STATION #4092,DEBIT,USD 38.98,USD,Standard card/account spend
+TXN-202603-1098,19/03/2026,2026-03-20,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,METRO TRANSIT PASS,DEBIT,USD 54.93,USD,Standard card/account spend
+TXN-202603-1099,2026-03-08,2026-03-10,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,CHEVRON GAS & MART,DEBIT,$37.62,USD,Standard card/account spend
+TXN-202603-1100,2026-03-20,2026-03-20,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,metro transit pass,DEBIT,USD 39.08,USD,Standard card/account spend
+TXN-202603-1101,2026-03-24,2026-03-24,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,CHEVRON GAS & MART,DEBIT,43.07,USD,Standard card/account spend
+TXN-202603-1102,2026-03-20,2026-03-21,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,AMAZON MARKETPLACE PMTS,DEBIT,147.05,USD,Standard card/account spend
+TXN-202603-1103,2026-03-17 10:52:04,2026-03-18,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,TARGET SUPERSTORE #0912,DEBIT,122.11,USD,Standard card/account spend
+TXN-202603-1104,2026-03-20,2026-03-20,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,AMAZON MARKETPLACE PMTS,DEBIT,45.04,USD,Standard card/account spend
+TXN-202603-1105,2026-03-11 20:19:36,2026-03-13,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,target superstore #0912,DEBIT,$118.85,USD,Standard card/account spend
+TXN-202603-1106,2026-03-23,2026-03-23,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,CITY DENTAL CLINIC,DEBIT,62.94,USD,Standard card/account spend
+TXN-202603-1107,21/03/2026,2026-03-21,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,CREDIT CARD INTEREST CHARGE,DEBIT,28.81,USD,Standard card/account spend
+TXN-202603-1108,2026-03-10,2026-03-12,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,OVERDRAFT / WIRE TRANSFER FEE,DEBIT,USD 28.75,USD,Standard card/account spend
+TXN-202603-1109,2026-03-19 15:20:00,2026-03-20,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,WHOLE FOODS MARKET #104,DEBIT,$195.00,USD,High-value spend event
+TXN-202603-1110,2026-03-24 15:20:00,2026-03-25,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,FRESH MARKET SUPERSTORE,DEBIT,$160.00,USD,High-value spend event
+TXN-202603-1111,2026-03-21 15:20:00,2026-03-22,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,BEST BUY ELECTRONICS,DEBIT,$285.00,USD,High-value spend event
+TXN-202603-1112,2026-03-10 19:15:00,2026-03-11,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,POS TXN #99482 UNKNOWN VENDOR,DEBIT,48.75,USD,Unrecognized merchant descriptor
+TXN-202603-1113,2026-03-23 19:15:00,2026-03-24,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,MISC ACH DEBIT 7721,DEBIT,39.50,USD,Unrecognized merchant descriptor
+TXN-202603-1114,2026-03-26 19:15:00,2026-03-27,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,CARD PURCHASE 4410 PENDING,DEBIT,42.00,USD,Unrecognized merchant descriptor
+TXN-202603-1115,2026-03-18 11:40:00,2026-03-19,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,REFUND - AMAZON MARKETPLACE PMTS,REFUND,-45.00,USD,Merchant refund / reversal credit
+TXN-202603-1116,2026-03-25 11:40:00,2026-03-26,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,REVERSAL CREDIT - WHOLE FOODS MARKET,REFUND,-22.50,USD,Merchant refund / reversal credit
+TXN-202603-1117,2026-03-31 23:55:00,2026-04-01,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,SHELL OIL STATION #4092,DEBIT,54.20,USD,Month-end boundary timestamp; posts next calendar month
+TXN-202604-1118,01/04/2026,2026-04-01,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,OAKWOOD APARTMENTS RENT ACH,DEBIT,USD 1550.00,USD,Recurring bill
+TXN-202604-1119,05/04/2026,2026-04-06,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,BLUECROSS HEALTH PREMIUM,DEBIT,185.00,USD,Recurring bill
+TXN-202604-1120,2026-04-08 12:32:00,2026-04-09,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,  METRO FIBER INTERNET  ,DEBIT,59.99,USD,Recurring bill
+TXN-202604-1121,12/04/2026,2026-04-13,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,CONEDISON ELECTRIC UTILITY,DEBIT,USD 136.64,USD,Recurring bill
+TXN-202604-1122,2026-04-14 08:05:00,2026-04-14,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,VERIZON WIRELESS AUTOPAY,DEBIT,USD 72.50,USD,Recurring bill
+TXN-202604-1123,2026-04-16 17:02:00,2026-04-16,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,SPOTIFY USA PREMIUM,DEBIT,11.99,USD,Recurring bill
+TXN-202604-1124,2026-04-18 12:11:00,2026-04-19,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,  NETFLIX.COM STREAMING  ,DEBIT,19.99,USD,Recurring bill
+TXN-202604-1125,20/04/2026,2026-04-21,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,APPLE CLOUD STORAGE,DEBIT,USD 9.99,USD,Recurring bill
+TXN-202604-1126,2026-04-07 17:26:44,2026-04-08,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,FRESH MARKET SUPERSTORE,DEBIT,63.05,USD,Standard card/account spend
+TXN-202604-1127,2026-04-10 17:07:49,2026-04-11,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,CHIPOTLE MEXICAN GRILL,DEBIT,15.31,USD,Standard card/account spend
+TXN-202604-1128,13/04/2026,2026-04-13,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,WHOLE FOODS MARKET #104,DEBIT,$61.32,USD,Standard card/account spend
+TXN-202604-1129,2026-04-24,2026-04-26,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,STARBUCKS COFFEE #8841,DEBIT,USD 10.31,USD,Standard card/account spend
+TXN-202604-1130,2026-04-15 09:14:53,2026-04-15,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,panera bread cafe #33,DEBIT,$12.24,USD,Standard card/account spend
+TXN-202604-1131,2026-04-11,2026-04-12,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,CHIPOTLE MEXICAN GRILL,DEBIT,32.62,USD,Standard card/account spend
+TXN-202604-1132,08/04/2026,2026-04-09,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,PANERA BREAD CAFE #33,DEBIT,USD 14.53,USD,Standard card/account spend
+TXN-202604-1133,11/04/2026,2026-04-12,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,WHOLE FOODS MARKET #104,DEBIT,USD 71.13,USD,Standard card/account spend
+TXN-202604-1134,2026-04-14 21:59:20,2026-04-14,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,PANERA BREAD CAFE #33,DEBIT,$25.35,USD,Standard card/account spend
+TXN-202604-1135,2026-04-25,2026-04-26,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,chipotle mexican grill,DEBIT,14.39,USD,Standard card/account spend
+TXN-202604-1136,2026-04-20 17:55:06,2026-04-21,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,WHOLE FOODS MARKET #104,DEBIT,55.00,USD,Standard card/account spend
+TXN-202604-1137,2026-04-22 11:04:30,2026-04-23,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,FRESH MARKET SUPERSTORE,DEBIT,66.10,USD,Standard card/account spend
+TXN-202604-1138,2026-04-19 19:20:40,2026-04-21,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,UBER TRIP HELP.UBER.COM,DEBIT,39.57,USD,Standard card/account spend
+TXN-202604-1139,2026-04-11 14:47:05,2026-04-12,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,CHEVRON GAS & MART,DEBIT,52.93,USD,Standard card/account spend
+TXN-202604-1140,02/04/2026,2026-04-02,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,chevron gas & mart,DEBIT,USD 54.82,USD,Standard card/account spend
+TXN-202604-1141,2026-04-18,2026-04-18,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,METRO TRANSIT PASS,DEBIT,36.20,USD,Standard card/account spend
+TXN-202604-1142,2026-04-09 22:58:37,2026-04-09,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,METRO TRANSIT PASS,DEBIT,USD 46.63,USD,Standard card/account spend
+TXN-202604-1143,2026-04-02 21:57:18,2026-04-04,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,TARGET SUPERSTORE #0912,DEBIT,53.53,USD,Standard card/account spend
+TXN-202604-1144,2026-04-11,2026-04-12,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,TARGET SUPERSTORE #0912,DEBIT,126.77,USD,Standard card/account spend
+TXN-202604-1145,2026-04-14 18:36:18,2026-04-16,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,target superstore #0912,DEBIT,38.67,USD,Standard card/account spend
+TXN-202604-1146,23/04/2026,2026-04-25,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,TARGET SUPERSTORE #0912,DEBIT,$28.81,USD,Standard card/account spend
+TXN-202604-1147,2026-04-09 13:39:16,2026-04-11,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,CITY DENTAL CLINIC,DEBIT,113.16,USD,Standard card/account spend
+TXN-202604-1148,03/04/2026,2026-04-03,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,CREDIT CARD INTEREST CHARGE,DEBIT,36.93,USD,Standard card/account spend
+TXN-202604-1149,27/04/2026,2026-04-28,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,OVERDRAFT / WIRE TRANSFER FEE,DEBIT,19.02,USD,Standard card/account spend
+TXN-202604-1150,2026-04-20 15:20:00,2026-04-21,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,AMC THEATRES TICKETS,DEBIT,$47.22,USD,High-value spend event
+TXN-202604-1151,2026-04-10 19:15:00,2026-04-11,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,POS TXN #99482 UNKNOWN VENDOR,DEBIT,48.75,USD,Unrecognized merchant descriptor
+TXN-202604-1152,2026-04-23 19:15:00,2026-04-24,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,MISC ACH DEBIT 7721,DEBIT,39.50,USD,Unrecognized merchant descriptor
+TXN-202604-1153,2026-04-18 11:40:00,2026-04-19,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,REFUND - AMAZON MARKETPLACE PMTS,REFUND,-45.00,USD,Merchant refund / reversal credit
+TXN-202604-1154,2026-04-25 11:40:00,2026-04-26,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,REVERSAL CREDIT - WHOLE FOODS MARKET,REFUND,-22.50,USD,Merchant refund / reversal credit
+TXN-202604-1155,2026-04-30 23:55:00,2026-05-01,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,SHELL OIL STATION #4092,DEBIT,54.20,USD,Month-end boundary timestamp; posts next calendar month
+TXN-202605-1156,2026-05-01 13:51:00,2026-05-01,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,  OAKWOOD APARTMENTS RENT ACH  ,DEBIT,1550.00,USD,Recurring bill
+TXN-202605-1157,2026-05-05 10:48:00,2026-05-05,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,BLUECROSS HEALTH PREMIUM,DEBIT,USD 185.00,USD,Recurring bill
+TXN-202605-1158,2026-05-08 09:50:00,2026-05-09,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,METRO FIBER INTERNET,DEBIT,USD 59.99,USD,Recurring bill
+TXN-202605-1159,12/05/2026,2026-05-13,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,CONEDISON ELECTRIC UTILITY,DEBIT,USD 107.94,USD,Recurring bill
+TXN-202605-1160,2026-05-14 17:24:00,2026-05-15,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,  VERIZON WIRELESS AUTOPAY  ,DEBIT,$72.50,USD,Recurring bill
+TXN-202605-1161,2026-05-16,2026-05-17,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,SPOTIFY USA PREMIUM,DEBIT,11.99,USD,Recurring bill
+TXN-202605-1162,18/05/2026,2026-05-19,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,NETFLIX.COM STREAMING,DEBIT,19.99,USD,Recurring bill
+TXN-202605-1163,2026-05-20 09:08:00,2026-05-20,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,APPLE CLOUD STORAGE,DEBIT,USD 9.99,USD,Recurring bill
+TXN-202605-1164,2026-05-09,2026-05-10,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,CHIPOTLE MEXICAN GRILL,DEBIT,15.88,USD,Standard card/account spend
+TXN-202605-1165,2026-05-17,2026-05-19,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,fresh market superstore,DEBIT,62.62,USD,Standard card/account spend
+TXN-202605-1166,2026-05-29 18:06:43,2026-05-30,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,CHIPOTLE MEXICAN GRILL,DEBIT,32.99,USD,Standard card/account spend
+TXN-202605-1167,2026-05-05 21:05:42,2026-05-05,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,STARBUCKS COFFEE #8841,DEBIT,USD 7.44,USD,Standard card/account spend
+TXN-202605-1168,2026-05-27,2026-05-29,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,TRADER JOE'S #219,DEBIT,$117.07,USD,Standard card/account spend
+TXN-202605-1169,27/05/2026,2026-05-27,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,STARBUCKS COFFEE #8841,DEBIT,$14.19,USD,Standard card/account spend
+TXN-202605-1170,2026-05-02 11:00:22,2026-05-02,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,whole foods market #104,DEBIT,$110.09,USD,Standard card/account spend
+TXN-202605-1171,2026-05-25 20:33:07,2026-05-27,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,STARBUCKS COFFEE #8841,DEBIT,5.86,USD,Standard card/account spend
+TXN-202605-1172,05/05/2026,2026-05-07,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,STARBUCKS COFFEE #8841,DEBIT,11.18,USD,Standard card/account spend
+TXN-202605-1173,2026-05-03 22:54:25,2026-05-04,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,FRESH MARKET SUPERSTORE,DEBIT,129.23,USD,Standard card/account spend
+TXN-202605-1174,2026-05-12 11:04:08,2026-05-13,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,WHOLE FOODS MARKET #104,DEBIT,USD 134.62,USD,Standard card/account spend
+TXN-202605-1175,2026-05-15 10:50:44,2026-05-15,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,chipotle mexican grill,DEBIT,23.86,USD,Standard card/account spend
+TXN-202605-1176,28/05/2026,2026-05-30,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,CHEVRON GAS & MART,DEBIT,46.41,USD,Standard card/account spend
+TXN-202605-1177,2026-05-13 11:43:59,2026-05-14,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,UBER TRIP HELP.UBER.COM,DEBIT,33.95,USD,Standard card/account spend
+TXN-202605-1178,25/05/2026,2026-05-27,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,SHELL OIL STATION #4092,DEBIT,49.82,USD,Standard card/account spend
+TXN-202605-1179,23/05/2026,2026-05-25,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,METRO TRANSIT PASS,DEBIT,USD 40.78,USD,Standard card/account spend
+TXN-202605-1180,2026-05-18 13:09:42,2026-05-19,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,uber trip help.uber.com,DEBIT,USD 17.11,USD,Standard card/account spend
+TXN-202605-1181,26/05/2026,2026-05-27,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,BEST BUY ELECTRONICS,DEBIT,109.32,USD,Standard card/account spend
+TXN-202605-1182,2026-05-26,2026-05-27,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,AMAZON MARKETPLACE PMTS,DEBIT,$62.53,USD,Standard card/account spend
+TXN-202605-1183,2026-05-04,2026-05-04,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,BEST BUY ELECTRONICS,DEBIT,160.04,USD,Standard card/account spend
+TXN-202605-1184,2026-05-07 18:19:46,2026-05-08,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,TARGET SUPERSTORE #0912,DEBIT,$73.36,USD,Standard card/account spend
+TXN-202605-1185,2026-05-03 09:17:28,2026-05-05,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,cvs pharmacy #7721,DEBIT,58.74,USD,Standard card/account spend
+TXN-202605-1186,2026-05-26 10:22:27,2026-05-26,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,CREDIT CARD INTEREST CHARGE,DEBIT,USD 24.56,USD,Standard card/account spend
+TXN-202605-1187,2026-05-21,2026-05-22,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,OVERDRAFT / WIRE TRANSFER FEE,DEBIT,USD 19.41,USD,Standard card/account spend
+TXN-202605-1188,2026-05-11 15:20:00,2026-05-12,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,DELTA AIR LINES TICKET,DEBIT,$365.00,USD,High-value spend event
+TXN-202605-1189,2026-05-13 15:20:00,2026-05-14,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,MARRIOTT HOTELS STAY,DEBIT,$240.00,USD,High-value spend event
+TXN-202605-1190,2026-05-22 15:20:00,2026-05-23,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,OVERDRAFT / WIRE TRANSFER FEE,DEBIT,$45.00,USD,High-value spend event
+TXN-202605-1191,2026-05-10 19:15:00,2026-05-11,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,POS TXN #99482 UNKNOWN VENDOR,DEBIT,48.75,USD,Unrecognized merchant descriptor
+TXN-202605-1192,2026-05-23 19:15:00,2026-05-24,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,MISC ACH DEBIT 7721,DEBIT,39.50,USD,Unrecognized merchant descriptor
+TXN-202605-1193,2026-05-18 11:40:00,2026-05-19,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,REFUND - AMAZON MARKETPLACE PMTS,REFUND,-45.00,USD,Merchant refund / reversal credit
+TXN-202605-1194,2026-05-25 11:40:00,2026-05-26,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,REVERSAL CREDIT - WHOLE FOODS MARKET,REFUND,-22.50,USD,Merchant refund / reversal credit
+TXN-202605-1195,2026-05-27 11:40:00,2026-05-28,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,AIRLINE TICKET REFUND - DELTA AIR LINES,REFUND,-125.00,USD,Merchant refund / reversal credit
+TXN-202605-1196,2026-05-31 23:55:00,2026-06-01,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,SHELL OIL STATION #4092,DEBIT,54.20,USD,Month-end boundary timestamp; posts next calendar month
+TXN-202606-1197,2026-06-01 09:00:00,2026-06-02,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,OAKWOOD APARTMENTS RENT ACH,DEBIT,"$1,550.00",USD,Recurring bill
+TXN-202606-1198,05/06/2026,2026-06-05,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,BLUECROSS HEALTH PREMIUM,DEBIT,185.00,USD,Recurring bill
+TXN-202606-1199,2026-06-08 14:55:00,2026-06-08,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,METRO FIBER INTERNET,DEBIT,59.99,USD,Recurring bill
+TXN-202606-1200,12/06/2026,2026-06-12,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,  CONEDISON ELECTRIC UTILITY  ,DEBIT,107.63,USD,Recurring bill
+TXN-202606-1201,14/06/2026,2026-06-15,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,VERIZON WIRELESS AUTOPAY,DEBIT,72.50,USD,Recurring bill
+TXN-202606-1202,2026-06-16,2026-06-17,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,SPOTIFY USA PREMIUM,DEBIT,11.99,USD,Recurring bill
+TXN-202606-1203,2026-06-18 13:05:00,2026-06-19,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,NETFLIX.COM STREAMING,DEBIT,$19.99,USD,Recurring bill
+TXN-202606-1204,2026-06-20 14:37:00,2026-06-21,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,  APPLE CLOUD STORAGE  ,DEBIT,9.99,USD,Recurring bill
+TXN-202606-1205,2026-06-09,2026-06-09,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,starbucks coffee #8841,DEBIT,USD 13.86,USD,Standard card/account spend
+TXN-202606-1206,2026-06-28,2026-06-28,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,STARBUCKS COFFEE #8841,DEBIT,$13.65,USD,Standard card/account spend
+TXN-202606-1207,2026-06-26 09:11:49,2026-06-28,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,PANERA BREAD CAFE #33,DEBIT,14.68,USD,Standard card/account spend
+TXN-202606-1208,2026-06-20 17:55:40,2026-06-21,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,FRESH MARKET SUPERSTORE,DEBIT,126.16,USD,Standard card/account spend
+TXN-202606-1209,11/06/2026,2026-06-12,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,CHIPOTLE MEXICAN GRILL,DEBIT,22.57,USD,Standard card/account spend
+TXN-202606-1210,2026-06-13 16:04:41,2026-06-13,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,chipotle mexican grill,DEBIT,14.27,USD,Standard card/account spend
+TXN-202606-1211,2026-06-20 13:20:38,2026-06-21,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,CHIPOTLE MEXICAN GRILL,DEBIT,32.14,USD,Standard card/account spend
+TXN-202606-1212,2026-06-28 17:45:05,2026-06-30,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,WHOLE FOODS MARKET #104,DEBIT,$125.53,USD,Standard card/account spend
+TXN-202606-1213,2026-06-16 12:23:23,2026-06-17,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,FRESH MARKET SUPERSTORE,DEBIT,USD 88.71,USD,Standard card/account spend
+TXN-202606-1214,27/06/2026,2026-06-27,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,FRESH MARKET SUPERSTORE,DEBIT,USD 101.04,USD,Standard card/account spend
+TXN-202606-1215,21/06/2026,2026-06-23,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,fresh market superstore,DEBIT,USD 120.57,USD,Standard card/account spend
+TXN-202606-1216,2026-06-14 11:38:45,2026-06-14,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,FRESH MARKET SUPERSTORE,DEBIT,USD 108.78,USD,Standard card/account spend
+TXN-202606-1217,2026-06-28 09:41:42,2026-06-29,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,CHEVRON GAS & MART,DEBIT,USD 54.10,USD,Standard card/account spend
+TXN-202606-1218,2026-06-08,2026-06-08,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,UBER TRIP HELP.UBER.COM,DEBIT,$19.41,USD,Standard card/account spend
+TXN-202606-1219,27/06/2026,2026-06-29,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,SHELL OIL STATION #4092,DEBIT,$45.47,USD,Standard card/account spend
+TXN-202606-1220,07/06/2026,2026-06-07,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,metro transit pass,DEBIT,$36.39,USD,Standard card/account spend
+TXN-202606-1221,2026-06-26 21:14:34,2026-06-26,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,METRO TRANSIT PASS,DEBIT,$46.43,USD,Standard card/account spend
+TXN-202606-1222,2026-06-20 21:29:49,2026-06-21,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,TARGET SUPERSTORE #0912,DEBIT,$95.83,USD,Standard card/account spend
+TXN-202606-1223,2026-06-06 15:03:41,2026-06-07,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,AMAZON MARKETPLACE PMTS,DEBIT,136.98,USD,Standard card/account spend
+TXN-202606-1224,2026-06-07 15:28:57,2026-06-09,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,TARGET SUPERSTORE #0912,DEBIT,36.39,USD,Standard card/account spend
+TXN-202606-1225,2026-06-13,2026-06-14,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,amazon marketplace pmts,DEBIT,139.16,USD,Standard card/account spend
+TXN-202606-1226,2026-06-02,2026-06-04,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,CVS PHARMACY #7721,DEBIT,$38.25,USD,Standard card/account spend
+TXN-202606-1227,2026-06-28 22:44:53,2026-06-28,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,OVERDRAFT / WIRE TRANSFER FEE,DEBIT,20.74,USD,Standard card/account spend
+TXN-202606-1228,2026-06-08 11:35:46,2026-06-10,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,OVERDRAFT / WIRE TRANSFER FEE,DEBIT,USD 15.38,USD,Standard card/account spend
+TXN-202606-1229,2026-06-15 15:20:00,2026-06-16,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,BEST BUY ELECTRONICS,DEBIT,$310.00,USD,High-value spend event
+TXN-202606-1230,2026-06-17 15:20:00,2026-06-18,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,ADOBE CREATIVE CLOUD,DEBIT,$78.00,USD,High-value spend event
+TXN-202606-1231,2026-06-10 19:15:00,2026-06-11,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,POS TXN #99482 UNKNOWN VENDOR,DEBIT,48.75,USD,Unrecognized merchant descriptor
+TXN-202606-1232,2026-06-23 19:15:00,2026-06-24,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,MISC ACH DEBIT 7721,DEBIT,39.50,USD,Unrecognized merchant descriptor
+TXN-202606-1233,2026-06-26 19:15:00,2026-06-27,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,CARD PURCHASE 4410 PENDING,DEBIT,42.00,USD,Unrecognized merchant descriptor
+TXN-202606-1234,2026-06-18 11:40:00,2026-06-19,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,REFUND - AMAZON MARKETPLACE PMTS,REFUND,-45.00,USD,Merchant refund / reversal credit
+TXN-202606-1235,2026-06-25 11:40:00,2026-06-26,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,REVERSAL CREDIT - WHOLE FOODS MARKET,REFUND,-22.50,USD,Merchant refund / reversal credit
+TXN-202606-1236,2026-06-30 23:55:00,2026-07-01,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,SHELL OIL STATION #4092,DEBIT,54.20,USD,Month-end boundary timestamp; posts next calendar month
+TXN-202601-1006,2026-01-16,2026-01-17,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,SPOTIFY USA PREMIUM,DEBIT,$11.99,USD,Duplicate bank feed export row
+TXN-202602-1043,2026-02-14 09:00:00,2026-02-15,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,VERIZON WIRELESS AUTOPAY,DEBIT,72.50,USD,Duplicate bank feed export row
+TXN-202603-1111,2026-03-21 15:20:00,2026-03-22,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,BEST BUY ELECTRONICS,DEBIT,$285.00,USD,Duplicate bank feed export row

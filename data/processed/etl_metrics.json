@@ -1,0 +1,13 @@
+{
+  "raw_row_count": 239,
+  "duplicates_removed": 3,
+  "clean_row_count": 236,
+  "uncategorised_count": 14,
+  "uncategorised_pct": 5.93,
+  "refund_count": 13,
+  "refund_total": 530.0,
+  "month_end_boundary_count": 6,
+  "gross_spend_total": 23286.43,
+  "net_spend_total": 22756.43,
+  "all_months_reconciled": true
+}

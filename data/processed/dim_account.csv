@@ -1,0 +1,5 @@
+ACCOUNT_ID,ACCOUNT_CODE,ACCOUNT_NAME,ACCOUNT_TYPE,INSTITUTION,CURRENCY
+1,ACC-CHK-01,Apex Checking Account,Checking,Apex National Bank,USD
+2,ACC-CRD-02,Sapphire Rewards Card,Credit Card,Apex National Bank,USD
+3,ACC-DBT-03,Metro Everyday Debit,Debit Card,Metro Trust Bank,USD
+4,ACC-WLT-04,FinPay Digital Wallet,Digital Wallet,FinPay Corp,USD

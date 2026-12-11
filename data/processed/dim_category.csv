@@ -1,0 +1,11 @@
+CATEGORY_ID,CATEGORY_NAME,CATEGORY_GROUP,IS_ESSENTIAL
+1,Housing & Rent,Essential,Y
+2,Groceries & Dining,Essential,Y
+3,Utilities & Telecom,Essential,Y
+4,Transport & Fuel,Essential,Y
+5,Healthcare & Insurance,Essential,Y
+6,Banking Fees & Interest,Financial,N
+7,Subscriptions & Digital,Discretionary,N
+8,Shopping & Retail,Discretionary,N
+9,Travel & Leisure,Discretionary,N
+10,Uncategorised,Review,N

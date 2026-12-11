@@ -1,0 +1,9 @@
+[project]
+name = "personal-expense-tracker"
+version = "1.0.0"
+description = "Banking & Finance Personal Expense Tracker with Python ETL, Oracle SQL/PLSQL Budget Governance, and BI Dashboard"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

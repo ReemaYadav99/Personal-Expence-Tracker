@@ -1,0 +1,25 @@
+{
+  "name": "Banking & Personal Finance Executive",
+  "dataColors": [
+    "#1E3A8A",
+    "#0F766E",
+    "#D97706",
+    "#DC2626",
+    "#4F46E5",
+    "#059669",
+    "#7C3AED",
+    "#EA580C",
+    "#0284C7",
+    "#64748B"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#1E3A8A",
+  "good": "#059669",
+  "neutral": "#D97706",
+  "bad": "#DC2626",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#0F172A" },
+    "callout": { "fontFace": "Segoe UI Bold", "fontSize": 26, "color": "#1E3A8A" }
+  }
+}

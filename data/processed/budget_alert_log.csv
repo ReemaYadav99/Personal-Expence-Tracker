@@ -1,0 +1,61 @@
+ALERT_ID,YEAR_MONTH,CATEGORY_NAME,NET_SPEND,BUDGET_LIMIT,VARIANCE_AMT,UTILIZATION_PCT,ALERT_STATUS,ALERT_MESSAGE
+4,2026-01,Transport & Fuel,320.02,240.0,-80.02,133.34,BREACH,BUDGET BREACH [2026-01 | Transport & Fuel]: Net spend $320.02 exceeded limit $240.00 (133.34%).
+2,2026-01,Groceries & Dining,681.07,650.0,-31.07,104.78,BREACH,BUDGET BREACH [2026-01 | Groceries & Dining]: Net spend $681.07 exceeded limit $650.00 (104.78%).
+3,2026-01,Utilities & Telecom,259.02,260.0,0.98,99.62,WARNING,BUDGET WARNING [2026-01 | Utilities & Telecom]: Utilization at 99.62% ($259.02 / $260.00).
+8,2026-01,Shopping & Retail,300.7,320.0,19.3,93.97,WARNING,BUDGET WARNING [2026-01 | Shopping & Retail]: Utilization at 93.97% ($300.70 / $320.00).
+1,2026-01,Housing & Rent,1550.0,1650.0,100.0,93.94,WARNING,"BUDGET WARNING [2026-01 | Housing & Rent]: Utilization at 93.94% ($1,550.00 / $1,650.00)."
+10,2026-01,Uncategorised,88.25,100.0,11.75,88.25,WARNING,BUDGET WARNING [2026-01 | Uncategorised]: Utilization at 88.25% ($88.25 / $100.00).
+6,2026-01,Banking Fees & Interest,45.48,60.0,14.52,75.8,OK,Within budget [2026-01 | Banking Fees & Interest]: 75.80% utilized.
+5,2026-01,Healthcare & Insurance,211.89,280.0,68.11,75.67,OK,Within budget [2026-01 | Healthcare & Insurance]: 75.67% utilized.
+7,2026-01,Subscriptions & Digital,41.97,110.0,68.03,38.15,OK,Within budget [2026-01 | Subscriptions & Digital]: 38.15% utilized.
+9,2026-01,Travel & Leisure,40.21,300.0,259.79,13.4,OK,Within budget [2026-01 | Travel & Leisure]: 13.40% utilized.
+15,2026-02,Healthcare & Insurance,303.23,280.0,-23.23,108.3,BREACH,BUDGET BREACH [2026-02 | Healthcare & Insurance]: Net spend $303.23 exceeded limit $280.00 (108.30%).
+12,2026-02,Groceries & Dining,679.13,650.0,-29.13,104.48,BREACH,BUDGET BREACH [2026-02 | Groceries & Dining]: Net spend $679.13 exceeded limit $650.00 (104.48%).
+14,2026-02,Transport & Fuel,249.07,240.0,-9.07,103.78,BREACH,BUDGET BREACH [2026-02 | Transport & Fuel]: Net spend $249.07 exceeded limit $240.00 (103.78%).
+11,2026-02,Housing & Rent,1550.0,1650.0,100.0,93.94,WARNING,"BUDGET WARNING [2026-02 | Housing & Rent]: Utilization at 93.94% ($1,550.00 / $1,650.00)."
+18,2026-02,Shopping & Retail,292.86,320.0,27.14,91.52,WARNING,BUDGET WARNING [2026-02 | Shopping & Retail]: Utilization at 91.52% ($292.86 / $320.00).
+13,2026-02,Utilities & Telecom,237.19,260.0,22.81,91.23,WARNING,BUDGET WARNING [2026-02 | Utilities & Telecom]: Utilization at 91.23% ($237.19 / $260.00).
+20,2026-02,Uncategorised,88.25,100.0,11.75,88.25,WARNING,BUDGET WARNING [2026-02 | Uncategorised]: Utilization at 88.25% ($88.25 / $100.00).
+16,2026-02,Banking Fees & Interest,48.19,60.0,11.81,80.32,WARNING,BUDGET WARNING [2026-02 | Banking Fees & Interest]: Utilization at 80.32% ($48.19 / $60.00).
+17,2026-02,Subscriptions & Digital,41.97,110.0,68.03,38.15,OK,Within budget [2026-02 | Subscriptions & Digital]: 38.15% utilized.
+19,2026-02,Travel & Leisure,37.02,300.0,262.98,12.34,OK,Within budget [2026-02 | Travel & Leisure]: 12.34% utilized.
+28,2026-03,Shopping & Retail,673.05,320.0,-353.05,210.33,BREACH,BUDGET BREACH [2026-03 | Shopping & Retail]: Net spend $673.05 exceeded limit $320.00 (210.33%).
+22,2026-03,Groceries & Dining,1251.72,650.0,-601.72,192.57,BREACH,"BUDGET BREACH [2026-03 | Groceries & Dining]: Net spend $1,251.72 exceeded limit $650.00 (192.57%)."
+30,2026-03,Uncategorised,130.25,100.0,-30.25,130.25,BREACH,BUDGET BREACH [2026-03 | Uncategorised]: Net spend $130.25 exceeded limit $100.00 (130.25%).
+24,2026-03,Transport & Fuel,267.88,240.0,-27.88,111.62,BREACH,BUDGET BREACH [2026-03 | Transport & Fuel]: Net spend $267.88 exceeded limit $240.00 (111.62%).
+26,2026-03,Banking Fees & Interest,57.56,60.0,2.44,95.93,WARNING,BUDGET WARNING [2026-03 | Banking Fees & Interest]: Utilization at 95.93% ($57.56 / $60.00).
+23,2026-03,Utilities & Telecom,246.94,260.0,13.06,94.98,WARNING,BUDGET WARNING [2026-03 | Utilities & Telecom]: Utilization at 94.98% ($246.94 / $260.00).
+21,2026-03,Housing & Rent,1550.0,1650.0,100.0,93.94,WARNING,"BUDGET WARNING [2026-03 | Housing & Rent]: Utilization at 93.94% ($1,550.00 / $1,650.00)."
+25,2026-03,Healthcare & Insurance,247.94,280.0,32.06,88.55,WARNING,BUDGET WARNING [2026-03 | Healthcare & Insurance]: Utilization at 88.55% ($247.94 / $280.00).
+27,2026-03,Subscriptions & Digital,41.97,110.0,68.03,38.15,OK,Within budget [2026-03 | Subscriptions & Digital]: 38.15% utilized.
+29,2026-03,Travel & Leisure,0.0,300.0,300.0,0.0,OK,Within budget [2026-03 | Travel & Leisure]: 0.00% utilized.
+34,2026-04,Transport & Fuel,284.35,240.0,-44.35,118.48,BREACH,BUDGET BREACH [2026-04 | Transport & Fuel]: Net spend $284.35 exceeded limit $240.00 (118.48%).
+35,2026-04,Healthcare & Insurance,298.16,280.0,-18.16,106.49,BREACH,BUDGET BREACH [2026-04 | Healthcare & Insurance]: Net spend $298.16 exceeded limit $280.00 (106.49%).
+33,2026-04,Utilities & Telecom,269.13,260.0,-9.13,103.51,BREACH,BUDGET BREACH [2026-04 | Utilities & Telecom]: Net spend $269.13 exceeded limit $260.00 (103.51%).
+31,2026-04,Housing & Rent,1550.0,1650.0,100.0,93.94,WARNING,"BUDGET WARNING [2026-04 | Housing & Rent]: Utilization at 93.94% ($1,550.00 / $1,650.00)."
+36,2026-04,Banking Fees & Interest,55.95,60.0,4.05,93.25,WARNING,BUDGET WARNING [2026-04 | Banking Fees & Interest]: Utilization at 93.25% ($55.95 / $60.00).
+40,2026-04,Uncategorised,88.25,100.0,11.75,88.25,WARNING,BUDGET WARNING [2026-04 | Uncategorised]: Utilization at 88.25% ($88.25 / $100.00).
+32,2026-04,Groceries & Dining,418.85,650.0,231.15,64.44,OK,Within budget [2026-04 | Groceries & Dining]: 64.44% utilized.
+38,2026-04,Shopping & Retail,202.78,320.0,117.22,63.37,OK,Within budget [2026-04 | Shopping & Retail]: 63.37% utilized.
+37,2026-04,Subscriptions & Digital,41.97,110.0,68.03,38.15,OK,Within budget [2026-04 | Subscriptions & Digital]: 38.15% utilized.
+39,2026-04,Travel & Leisure,47.22,300.0,252.78,15.74,OK,Within budget [2026-04 | Travel & Leisure]: 15.74% utilized.
+49,2026-05,Travel & Leisure,480.0,300.0,-180.0,160.0,BREACH,BUDGET BREACH [2026-05 | Travel & Leisure]: Net spend $480.00 exceeded limit $300.00 (160.00%).
+46,2026-05,Banking Fees & Interest,88.97,60.0,-28.97,148.28,BREACH,BUDGET BREACH [2026-05 | Banking Fees & Interest]: Net spend $88.97 exceeded limit $60.00 (148.28%).
+48,2026-05,Shopping & Retail,360.25,320.0,-40.25,112.58,BREACH,BUDGET BREACH [2026-05 | Shopping & Retail]: Net spend $360.25 exceeded limit $320.00 (112.58%).
+44,2026-05,Transport & Fuel,242.27,240.0,-2.27,100.95,BREACH,BUDGET BREACH [2026-05 | Transport & Fuel]: Net spend $242.27 exceeded limit $240.00 (100.95%).
+42,2026-05,Groceries & Dining,642.53,650.0,7.47,98.85,WARNING,BUDGET WARNING [2026-05 | Groceries & Dining]: Utilization at 98.85% ($642.53 / $650.00).
+41,2026-05,Housing & Rent,1550.0,1650.0,100.0,93.94,WARNING,"BUDGET WARNING [2026-05 | Housing & Rent]: Utilization at 93.94% ($1,550.00 / $1,650.00)."
+43,2026-05,Utilities & Telecom,240.43,260.0,19.57,92.47,WARNING,BUDGET WARNING [2026-05 | Utilities & Telecom]: Utilization at 92.47% ($240.43 / $260.00).
+50,2026-05,Uncategorised,88.25,100.0,11.75,88.25,WARNING,BUDGET WARNING [2026-05 | Uncategorised]: Utilization at 88.25% ($88.25 / $100.00).
+45,2026-05,Healthcare & Insurance,243.74,280.0,36.26,87.05,WARNING,BUDGET WARNING [2026-05 | Healthcare & Insurance]: Utilization at 87.05% ($243.74 / $280.00).
+47,2026-05,Subscriptions & Digital,41.97,110.0,68.03,38.15,OK,Within budget [2026-05 | Subscriptions & Digital]: 38.15% utilized.
+58,2026-06,Shopping & Retail,673.36,320.0,-353.36,210.42,BREACH,BUDGET BREACH [2026-06 | Shopping & Retail]: Net spend $673.36 exceeded limit $320.00 (210.42%).
+60,2026-06,Uncategorised,130.25,100.0,-30.25,130.25,BREACH,BUDGET BREACH [2026-06 | Uncategorised]: Net spend $130.25 exceeded limit $100.00 (130.25%).
+52,2026-06,Groceries & Dining,759.46,650.0,-109.46,116.84,BREACH,BUDGET BREACH [2026-06 | Groceries & Dining]: Net spend $759.46 exceeded limit $650.00 (116.84%).
+57,2026-06,Subscriptions & Digital,119.97,110.0,-9.97,109.06,BREACH,BUDGET BREACH [2026-06 | Subscriptions & Digital]: Net spend $119.97 exceeded limit $110.00 (109.06%).
+54,2026-06,Transport & Fuel,256.0,240.0,-16.0,106.67,BREACH,BUDGET BREACH [2026-06 | Transport & Fuel]: Net spend $256.00 exceeded limit $240.00 (106.67%).
+51,2026-06,Housing & Rent,1550.0,1650.0,100.0,93.94,WARNING,"BUDGET WARNING [2026-06 | Housing & Rent]: Utilization at 93.94% ($1,550.00 / $1,650.00)."
+53,2026-06,Utilities & Telecom,240.12,260.0,19.88,92.35,WARNING,BUDGET WARNING [2026-06 | Utilities & Telecom]: Utilization at 92.35% ($240.12 / $260.00).
+55,2026-06,Healthcare & Insurance,223.25,280.0,56.75,79.73,OK,Within budget [2026-06 | Healthcare & Insurance]: 79.73% utilized.
+56,2026-06,Banking Fees & Interest,36.12,60.0,23.88,60.2,OK,Within budget [2026-06 | Banking Fees & Interest]: 60.20% utilized.
+59,2026-06,Travel & Leisure,0.0,300.0,300.0,0.0,OK,Within budget [2026-06 | Travel & Leisure]: 0.00% utilized.
